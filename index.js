@@ -991,7 +991,8 @@ function buildSettingsUI() {
           <b>MediaViewer</b>
           <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
         </div>
-        <div class="inline-drawer-content mv_flex">
+        <div class="inline-drawer-content">
+          <div class="mv_flex">
           <label class="checkbox_label"><input type="checkbox" id="mv_enabled"> Enabled</label>
           <label class="checkbox_label"><input type="checkbox" id="mv_chat"> Chat media</label>
           <label class="checkbox_label"><input type="checkbox" id="mv_avatars"> Avatars</label>
@@ -1000,6 +1001,7 @@ function buildSettingsUI() {
           <label>Hold zoom<input type="number" id="mv_holdzoom" class="text_pole" min="1.05" max="6" step="0.05" style="width:90px"></label>
           <label>Max zoom<input type="number" id="mv_maxzoom" class="text_pole" min="2" max="12" step="0.5" style="width:90px"></label>
           <label>Edge resistance<input type="number" id="mv_edgeresist" class="text_pole" min="0" max="800" step="20" style="width:90px"></label>
+          </div>
         </div>
       </div>
     </div>`;
